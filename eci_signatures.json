@@ -3694,5 +3694,173 @@
         "percentage": 0.97
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-18T01:01:34Z",
+    "total_signatures": 6216,
+    "countries": [
+      {
+        "country": "Austria",
+        "signatures": 188,
+        "threshold": 14400,
+        "percentage": 1.31
+      },
+      {
+        "country": "Belgium",
+        "signatures": 312,
+        "threshold": 15840,
+        "percentage": 1.97
+      },
+      {
+        "country": "Bulgaria",
+        "signatures": 45,
+        "threshold": 12240,
+        "percentage": 0.37
+      },
+      {
+        "country": "Croatia",
+        "signatures": 50,
+        "threshold": 8640,
+        "percentage": 0.58
+      },
+      {
+        "country": "Cyprus",
+        "signatures": 19,
+        "threshold": 4320,
+        "percentage": 0.44
+      },
+      {
+        "country": "Czechia",
+        "signatures": 38,
+        "threshold": 15120,
+        "percentage": 0.25
+      },
+      {
+        "country": "Denmark",
+        "signatures": 54,
+        "threshold": 10800,
+        "percentage": 0.5
+      },
+      {
+        "country": "Estonia",
+        "signatures": 15,
+        "threshold": 5040,
+        "percentage": 0.3
+      },
+      {
+        "country": "Finland",
+        "signatures": 110,
+        "threshold": 10800,
+        "percentage": 1.02
+      },
+      {
+        "country": "France",
+        "signatures": 718,
+        "threshold": 58320,
+        "percentage": 1.23
+      },
+      {
+        "country": "Germany",
+        "signatures": 619,
+        "threshold": 69120,
+        "percentage": 0.9
+      },
+      {
+        "country": "Greece",
+        "signatures": 123,
+        "threshold": 15120,
+        "percentage": 0.81
+      },
+      {
+        "country": "Hungary",
+        "signatures": 45,
+        "threshold": 15120,
+        "percentage": 0.3
+      },
+      {
+        "country": "Ireland",
+        "signatures": 256,
+        "threshold": 10080,
+        "percentage": 2.54
+      },
+      {
+        "country": "Italy",
+        "signatures": 1288,
+        "threshold": 54720,
+        "percentage": 2.35
+      },
+      {
+        "country": "Latvia",
+        "signatures": 19,
+        "threshold": 6480,
+        "percentage": 0.29
+      },
+      {
+        "country": "Lithuania",
+        "signatures": 32,
+        "threshold": 7920,
+        "percentage": 0.4
+      },
+      {
+        "country": "Luxembourg",
+        "signatures": 11,
+        "threshold": 4320,
+        "percentage": 0.25
+      },
+      {
+        "country": "Malta",
+        "signatures": 14,
+        "threshold": 4320,
+        "percentage": 0.32
+      },
+      {
+        "country": "Netherlands",
+        "signatures": 901,
+        "threshold": 22320,
+        "percentage": 4.04
+      },
+      {
+        "country": "Poland",
+        "signatures": 166,
+        "threshold": 38160,
+        "percentage": 0.44
+      },
+      {
+        "country": "Portugal",
+        "signatures": 286,
+        "threshold": 15120,
+        "percentage": 1.89
+      },
+      {
+        "country": "Romania",
+        "signatures": 108,
+        "threshold": 23760,
+        "percentage": 0.45
+      },
+      {
+        "country": "Slovakia",
+        "signatures": 37,
+        "threshold": 10800,
+        "percentage": 0.34
+      },
+      {
+        "country": "Slovenia",
+        "signatures": 47,
+        "threshold": 6480,
+        "percentage": 0.73
+      },
+      {
+        "country": "Spain",
+        "signatures": 569,
+        "threshold": 43920,
+        "percentage": 1.3
+      },
+      {
+        "country": "Sweden",
+        "signatures": 146,
+        "threshold": 15120,
+        "percentage": 0.97
+      }
+    ]
   }
 ]
